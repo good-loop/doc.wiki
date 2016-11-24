@@ -13,8 +13,10 @@ Put these tags where you want an ad to appear:
 For an in-read ad:
 
 ```
-<div class='good-loop-ad' charities='' format=''></div>
+<div class='good-loop-ad' charities='' format='inread'></div>
 ```
+
+The ad-unit will take it's size from the containing div, and will automatically adapt between desktop / tablet / mobile.
 
 For a fixed overlay ad:
 
