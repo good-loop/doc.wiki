@@ -13,7 +13,7 @@ Put these tags where you want an ad to appear:
 For an in-read ad:
 
 ```
-<div class='good-loop-ad' charities='' format='inread'></div>
+<div class='good-loop-ad' format='inread'></div>
 ```
 
 The ad-unit will take it's size from the containing div, and will automatically adapt between desktop / tablet / mobile.
@@ -21,7 +21,7 @@ The ad-unit will take it's size from the containing div, and will automatically 
 For a fixed overlay ad:
 
 ```
-<div class='good-loop-ad' charities='' format='fixed'></div>
+<div class='good-loop-ad' format='fixed'></div>
 ```
 
 These tags can be placed in the html (recommended) - or they can be placed in the article text (which can be easier with CMS systems like WordPress).
