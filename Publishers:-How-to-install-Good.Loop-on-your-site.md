@@ -1,4 +1,6 @@
 
+# Status: Draft! Please do not use this yet. #
+
 Installing Good.Loop is quick and safe. You have to put some tags into your pages. You can put these directly into the pages. Or if you use a tag manager (e.g. Google Tag Manager), then you can install Good.Loop via this. Please contact us if you have any issues.
 
 Put this tag on every page. It can go anywhere in the html. We recommend placing them at the bottom of the page (e.g. just before the closing /body tag):
