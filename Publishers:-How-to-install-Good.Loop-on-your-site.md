@@ -27,7 +27,7 @@ These tags can be placed in the html (recommended) - or they can be placed in th
 
 The ad-unit will take it's size from the containing div, and will automatically adapt between desktop / tablet / mobile. 
 
-For information on the advert format, see [[Advertisers: Supported Ad Formats]]. [Advertisers: Supported Ad Formats] [foo]([Advertisers: Supported Ad Formats)
+For information on the advert format, see [[Advertisers: Supported Ad Formats]].
 
 ## Blocking Ads on a Page
 
