@@ -3,33 +3,41 @@
 
 Installing Good.Loop is quick and safe. You have to put some tags into your pages. You can put these directly into the pages. Or if you use a tag manager (e.g. Google Tag Manager), then you can install Good.Loop via this. Please contact us if you have any issues.
 
-Put this tag on every page. It can go anywhere in the html. We recommend placing them at the bottom of the page (e.g. just before the closing /body tag):
+Put this snippet into your page wherever you want an advert:
 
 ```
-<script src='//pub.good-loop.com/site.js'></script>
+<script src='//ads.good-loop.com/adunit.js' async></script>
+<div class='goodloopad'></div>
 ```
 
-Put these tags where you want an ad to appear:
+Our ad-unit does not slow down your page -- it uses *asynchronous loading*, so your page load is not affected.
 
-For an in-read ad:
+You can put multiple advert tags onto a page.
 
-```
-<div class='good-loop-ad' format='inread'></div>
-```
+## Coming Soon: Options
 
-For a fixed overlay ad:
+There will be options you can set:
 
-```
-<div class='good-loop-ad' format='fixed'></div>
-```
+### The Format
 
-These tags can be placed in the html (recommended) - or they can be placed in the article text (which can be easier with CMS systems like WordPress).
+Set `data-format` to one of:
 
-## Ad-Unit Size: automatic
+ - `medium-rectangle`
+ - `inread`
+ - `fixed`
+
+### The Size: Automatic by default
 
 The ad-unit will take it's size from the containing div, and will automatically adapt between desktop / tablet / mobile. 
 
-For information on the advert format, see [[Advertisers: Supported Ad Formats]].
+However you can override this and set the width and height inside a `style` property. For example:
+
+```
+<script src='//ads.good-loop.com/adunit.js' async></script>
+<div class='goodloopad' style='width:300px;height:250px;'></div>
+```
+
+Good-Loop will adapt to any size. However you will get the best results if you stick to standard ad formats. Otherwise spacing may not be ideal. For information on the advert formats, see [[Advertisers: Supported Ad Formats]].
 
 ## Blocking Ads on a Page
 
@@ -45,5 +53,5 @@ However that can be cumbersome if you want an ad on most pages, but with a few e
 
 What if you just want tracking, no adverts? Then use this tag instead:
 ```
-<img src='//pub.good-loop.com/lg' style='width:1;height:1;opacity:0.1;'/>
+<img src='//ads.good-loop.com/lg' style='width:1;height:1;opacity:0.1;'/>
 ```
