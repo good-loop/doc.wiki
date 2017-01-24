@@ -6,7 +6,7 @@ Installing Good.Loop is quick and safe. You have to put some tags into your page
 Put this snippet into your page wherever you want an advert:
 
 ```
-<script src='//ads.good-loop.com/adunit.js' async></script>
+<script src='//as.good-loop.com/unit.js' async></script>
 <div class='goodloopad'></div>
 ```
 
@@ -33,7 +33,7 @@ The ad-unit will take it's size from the containing div, and will automatically 
 However you can override this and set the width and height inside a `style` property. For example:
 
 ```
-<script src='//ads.good-loop.com/adunit.js' async></script>
+<script src='//as.good-loop.com/unit.js' async></script>
 <div class='goodloopad' style='width:300px;height:250px;'></div>
 ```
 
@@ -53,5 +53,5 @@ However that can be cumbersome if you want an ad on most pages, but with a few e
 
 What if you just want tracking, no adverts? Then use this tag instead:
 ```
-<img src='//ads.good-loop.com/lg' style='width:1;height:1;opacity:0.1;'/>
+<img src='//as.good-loop.com/lg' style='width:1;height:1;opacity:0.1;'/>
 ```
