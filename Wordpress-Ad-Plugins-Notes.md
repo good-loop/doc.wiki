@@ -2,10 +2,10 @@
 <br>
 Table of Contents
 =================
-*[Requirements for Good-Loop Ads](#requirements-for-good-loop-ads)
-*[Tested Plugins](#tested-plugins)
-*[Quick Start](#quick-start)
-**[Wordpress Ad Widget](#wordpress-ad-widget)
+* [Requirements for Good-Loop Ads](#requirements-for-good-loop-ads)
+* [Tested Plugins](#tested-plugins)
+* [Quick Start](#quick-start)
+** [Wordpress Ad Widget](#wordpress-ad-widget)
 
 
 
