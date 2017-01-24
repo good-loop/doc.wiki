@@ -14,6 +14,8 @@ Our ad-unit does not slow down your page -- it uses *asynchronous loading*, so y
 
 You can put multiple advert tags onto a page.
 
+**That is all that's needed for basic setup! The rest of this page lists advanced options.**
+
 ## Coming Soon: Options
 
 There will be options you can set:
