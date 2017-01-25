@@ -1,6 +1,4 @@
 
-# Status: Draft! Please do not use this yet. #
-
 Installing Good.Loop is quick and safe. You have to put some tags into your pages. You can put these directly into the pages. Or if you use a tag manager (e.g. Google Tag Manager), then you can install Good.Loop via this. Please contact us if you have any issues.
 
 Put this snippet into your page wherever you want an advert:
