@@ -53,5 +53,5 @@ However that can be cumbersome if you want an ad on most pages, but with a few e
 
 What if you just want tracking, no adverts? Then use this tag instead:
 ```
-<img src='//as.good-loop.com/lg' style='width:1;height:1;opacity:0.1;'/>
+<img src='//lg.good-loop.com/trk' style='width:1;height:1;opacity:0.1;'/>
 ```
