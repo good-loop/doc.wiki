@@ -1,5 +1,6 @@
 #Browser Compatibility List#
 <br>
+
 Browser | Version | Compatibile
 --- | --- | ---
 Chrome | 56 |	YES |
