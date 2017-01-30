@@ -1,6 +1,6 @@
 #Browser Compatibility List#
 <br>
- Browser | Version	| Compatibile?
+ Browser | Version	| Compatibile
 --- | --- | ---
 Chrome | 56 |	YES |
 Chrome (mobile)	| 55		|	TESTING
