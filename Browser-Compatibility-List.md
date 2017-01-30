@@ -9,5 +9,6 @@ Firefox			| 51		|	YES
 Firefox (mobile)	| 50		|	YES
 Safari			| 10		|	TESTING
 Safai (iOS)		|			|	
-IE 				| 9			|	
-Microsoft Edge	|			|	
+IE 				| 9			|
+IE 				| 11 		| 	TESTING	
+Microsoft Edge	| 38		|	TESTING
