@@ -7,7 +7,8 @@ If you're using a template editor, just insert an image with the url: `//lg.good
 Or if you can edit the page html, just put the following in:
 
 ```
-<img src='//lg.good-loop.com/pxl' style='z-index:-1;position:absolute;bottom:0px;left:0px;width:1;height:1;'/>
+<img src='//lg.good-loop.com/pxl' 
+   style='z-index:-1;position:absolute;bottom:0px;left:0px;width:1;height:1;'/>
 ```
 
 Want to test your setup? Just email us an example url from your site and we'll check it's all working.
