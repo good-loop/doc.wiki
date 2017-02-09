@@ -7,7 +7,7 @@ Chrome | 56 |	YES |
 Chrome (mobile)	| 55		|	YES
 Firefox			| 51		|	YES
 Firefox (mobile)	| 50		|	YES
-Safari			| 10		|	TESTING
+Safari			| 10		|	YES
 Safari (iOS)		|			|	
 IE 				| 9			|
 IE 				| 11 		| 	YES	
