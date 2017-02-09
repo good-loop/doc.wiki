@@ -11,4 +11,4 @@ Safari			| 10		|	TESTING
 Safari (iOS)		|			|	
 IE 				| 9			|
 IE 				| 11 		| 	YES	
-Microsoft Edge	| 38		|	TESTING
+Microsoft Edge	| 38		|	YES
