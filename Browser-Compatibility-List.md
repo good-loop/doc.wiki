@@ -10,5 +10,5 @@ Firefox (mobile)	| 50		|	YES
 Safari			| 10		|	TESTING
 Safari (iOS)		|			|	
 IE 				| 9			|
-IE 				| 11 		| 	TESTING	
+IE 				| 11 		| 	YES	
 Microsoft Edge	| 38		|	TESTING
