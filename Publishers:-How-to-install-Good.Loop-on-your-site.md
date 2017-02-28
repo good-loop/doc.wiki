@@ -18,29 +18,18 @@ You can put multiple advert tags onto a page.
 
 There will be options you can set:
 
-### The Format
+### The Format: Automatic
 
-Good-Loop provides several formats. By default, the code will pick the best for the space.
-You can override this by setting `data-format` to one of:
+Good-Loop provides several formats. By default, the adunit will automatically pick the best size for the space.
 
- - `medium-rectangle` a 300 x 250px block
- - `leaderboard` a 728 x 90px banner 
- - `fixed` a full-width x 100px banner that sticks to the bottom of the page.
+If needed, you can override this by setting the attribute `data-format` and/or `data-mobile-format` to one of:
+
+ - `medium-rectangle` a 300 x 250px block, good for the side of the page
+ - `leaderboard` a 728 x 90px banner, good for the top of the page, or across the 
+ - `fixed` a full-width x 90px banner that sticks to the bottom of the page.
 
 Medium Rectangle and Leaderboard are [IAB standard formats](https://en.wikipedia.org/wiki/Web_banner#Standard_sizes)
 
-### The Size: Automatic by default
-
-The ad-unit will take it's size from the containing div, and will automatically adapt between desktop / tablet / mobile. 
-
-However you can override this and set the width and height inside a `style` property. For example:
-
-```
-<script src='//as.good-loop.com/unit.js' async></script>
-<div class='goodloopad' style='width:300px;height:250px;'></div>
-```
-
-Good-Loop will adapt to any size. However you will get the best results if you stick to standard ad formats. Otherwise spacing may not be ideal. For information on the advert formats, see [[Advertisers: Supported Ad Formats]].
 
 ## Blocking Ads on a Page
 
