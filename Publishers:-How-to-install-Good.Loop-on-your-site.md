@@ -20,11 +20,14 @@ There will be options you can set:
 
 ### The Format
 
-Set `data-format` to one of:
+Good-Loop provides several formats. By default, the code will pick the best for the space.
+You can override this by setting `data-format` to one of:
 
- - `medium-rectangle`
- - `inread`
- - `fixed`
+ - `medium-rectangle` a 300 x 250px block
+ - `leaderboard` a 728 x 90px banner 
+ - `fixed` a full-width x 100px banner that sticks to the bottom of the page.
+
+Medium Rectangle and Leaderboard are [IAB standard formats](https://en.wikipedia.org/wiki/Web_banner#Standard_sizes)
 
 ### The Size: Automatic by default
 
