@@ -12,6 +12,8 @@ Our ad-unit does not slow down your page -- it uses *asynchronous loading*, so y
 
 You can put multiple advert tags onto a page.
 
+Now contact us to let us know which charities you want to support. We'll set that up, and switch your flow of adverts on (until then, you won't see any change on your site). You can change the charities later.
+
 **That is all that's needed for basic setup! The rest of this page lists advanced options.**
 
 ## Coming Soon: Options
