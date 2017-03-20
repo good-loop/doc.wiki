@@ -8,7 +8,8 @@ Insert the following snippet of html into your web-page:
 
 ```
 <script async src='//as.good-loop.com/pxl.js'></script>
-<img src='//lg.good-loop.com/pxl' style='position:absolute;bottom:0px;left:0px;width:1;height:1;'/>
+<img src='//lg.good-loop.com/pxl' 
+	style='position:absolute;bottom:0px;left:0px;width:1;height:1;'/>
 ```
 
 You can put this directly into the pages. Or if you use a tag manager (e.g. Google Tag Manager), then you can install the tracking pixel via this. Please contact us if you have any issues.
