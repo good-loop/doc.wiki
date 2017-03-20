@@ -14,6 +14,7 @@ Insert the following snippet of html into your web-page:
 
 You can put this directly into the pages. Or if you use a tag manager (e.g. Google Tag Manager), then you can install the tracking pixel via this. Please contact us if you have any issues.
 
+It is invisible. You shouldn't see anything when it's installed.
 
 ## 2. Tracking page-views only
 
