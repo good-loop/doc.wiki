@@ -1,6 +1,6 @@
-There are two versions. The first gives more information, whilst the second is easier to setup.
+There are two versions, *enhanced* and *basic*. The first gives more information, whilst the second is easier to setup.
 
-## 1. Tracking page-views and exits (e.g. click-throughs)
+## 1. Enhanced Tracking (page-views and exits, e.g. click-throughs)
 
 This is the best version, which can track when people exit your website. For example, if they click though to visit an affiliate (so it's useful for tracking conversions).
 
@@ -16,7 +16,7 @@ You can put this directly into the pages. Or if you use a tag manager (e.g. Goog
 
 It is invisible. You shouldn't see anything when it's installed.
 
-## 2. Tracking page-views only
+## 2. Basic Tracking (page-views only)
 
 This version is really easy to install. It tracks page-views on your site, but it doesn't track exits.
 
