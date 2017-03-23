@@ -32,7 +32,8 @@ For example, here's a tag which will always be a medium-rectangle, even on mobil
 
 ```
 <script src='//as.good-loop.com/unit.js' async></script>
-<div class='goodloopad' data-format='medium-rectangle' data-mobile-format='medium-rectangle'></div>
+<div class='goodloopad' 
+	data-format='medium-rectangle' data-mobile-format='medium-rectangle'></div>
 ```
 
 Medium Rectangle and Leaderboard are [IAB standard formats](https://en.wikipedia.org/wiki/Web_banner#Standard_sizes)
