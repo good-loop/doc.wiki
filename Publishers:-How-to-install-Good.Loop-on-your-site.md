@@ -16,11 +16,9 @@ Now contact us to let us know which charities you want to support. We'll set tha
 
 **That is all that's needed for basic setup! The rest of this page lists advanced options.**
 
-## Coming Soon: Options
+## Options
 
-There will be options you can set:
-
-### The Format: Automatic
+### The Format / Size
 
 Good-Loop provides several formats. By default, the adunit will automatically pick the best size for the space.
 
