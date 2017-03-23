@@ -20,13 +20,20 @@ Now contact us to let us know which charities you want to support. We'll set tha
 
 ### The Format / Size
 
-Good-Loop provides several formats. By default, the adunit will automatically pick the best size for the space.
+Good-Loop provides several formats. By default, the adunit will automatically pick the best size for the space. You don't have to set anything.
 
 If needed, you can override this by setting the attribute `data-format` and/or `data-mobile-format` to one of:
 
- - `medium-rectangle` a 300 x 250px block, good for the side of the page
- - `leaderboard` a 728 x 90px banner, good for the top of the page, or across the 
- - `fixed` a full-width x 90px banner that sticks to the bottom of the page.
+ - `medium-rectangle` a 300 x 250px block, good for the side of the page, or as an inset in an article.
+ - `leaderboard` a 728 x 90px banner, good for the top of the page, inline in articles, or across the bottom.
+ - `fixed` a full-width x 90px banner that sticks to the bottom of the page. This is the default for mobile.
+
+For example, here's a tag which will always be a medium-rectangle, even on mobile:
+
+```
+<script src='//as.good-loop.com/unit.js' async></script>
+<div class='goodloopad' data-format='medium-rectangle' data-mobile-format='medium-rectangle'></div>
+```
 
 Medium Rectangle and Leaderboard are [IAB standard formats](https://en.wikipedia.org/wiki/Web_banner#Standard_sizes)
 
