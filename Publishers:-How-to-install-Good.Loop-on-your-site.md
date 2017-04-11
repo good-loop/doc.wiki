@@ -27,6 +27,7 @@ If needed, you can override this by setting the attribute `data-format` and/or `
  - `medium-rectangle` a 300 x 250px block, good for the side of the page, or as an inset in an article.
  - `leaderboard` a 728 x 90px banner, good for the top of the page, inline in articles, or across the bottom.
  - `fixed` a full-width x 90px banner that sticks to the bottom of the page. This is the default for mobile.
+ - `vertical-banner` a thin 120 x 240px block, for when space is very limited.
 
 For example, here's a tag which will always be a medium-rectangle, even on mobile:
 
@@ -41,7 +42,7 @@ For example, here's a tag which will always be a medium-rectangle, even on mobil
 Notes: 
 
 * Whitespace doesn't affect the tag, as long a sit remains valid html.
-* Medium Rectangle and Leaderboard are [IAB standard formats](https://en.wikipedia.org/wiki/Web_banner#Standard_sizes)
+* Medium Rectangle, Leaderboard, and Vertical Banner. are [IAB standard formats](https://en.wikipedia.org/wiki/Web_banner#Standard_sizes)
 
 
 ## Blocking Ads on a Page
