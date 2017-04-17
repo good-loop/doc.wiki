@@ -4,8 +4,8 @@ Installing Good.Loop is quick and safe. You have to put some tags into your page
 Put this snippet into your page wherever you want an advert:
 
 ```
-<script src='//as.good-loop.com/unit.js?site=%%SITE%%' async></script>
 <div class='goodloopad'></div>
+<script src='//as.good-loop.com/unit.js?site=%%SITE%%' async></script>
 ```
 
 Our ad-unit does not slow down your page -- it uses *asynchronous loading*, so your page load is not affected.
