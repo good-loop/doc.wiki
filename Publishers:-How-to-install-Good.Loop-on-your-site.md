@@ -1,10 +1,10 @@
 
-Installing Good.Loop is quick and safe. You have to put some tags into your pages. You can put these directly into the pages. Or if you use a tag manager (e.g. Google Tag Manager), then you can install Good.Loop via this. Please contact us if you have any issues.
+Installing Good.Loop is quick and safe. You have to put some tags into your pages. You can put these directly into the pages. Or if you use a tag manager (e.g. Google Tag Manager), then you can install Good.Loop via this. If you use DoubleClick for Publishers (DfP), please see [this guide](install-in-dfp). Please contact us if you have any issues.
 
 Put this snippet into your page wherever you want an advert:
 
 ```
-<script src='//as.good-loop.com/unit.js' async></script>
+<script src='//as.good-loop.com/unit.js?site=%%SITE%%' async></script>
 <div class='goodloopad'></div>
 ```
 
