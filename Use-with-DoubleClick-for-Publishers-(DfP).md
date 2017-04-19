@@ -3,5 +3,7 @@ Coming soon...
 
 Meanwhile, please contact us for info.
 
-```<script src='//as.good-loop.com/unit.js?site=%%SITE%%' async></script>
-<div class='goodloopad'></div>```
+```
+<div class='goodloopad'></div>
+<script src='//as.good-loop.com/unit.js?site=%%SITE%%&width=%%WIDTH%%&height=%%HEIGHT%%&adunit=%%ADUNIT%%&cb=%%CACHEBUSTER%%' async></script>
+```
