@@ -26,7 +26,7 @@ If needed, you can override this by setting the attribute `data-format` and/or `
 
  - `medium-rectangle` a 300 x 250px block, good for the side of the page, or as an inset in an article.
  - `leaderboard` a 728 x 90px banner, good for the top of the page, inline in articles, or across the bottom.
- - `sticky-bottom` a full-width x 90px banner that sticks to the bottom of the page. This is the default for mobile - there should be no need to set this.
+ - `sticky-footer` a full-width x 90px banner that sticks to the bottom of the page. This is the default for mobile - there should be no need to set this.
  - `vertical-banner` a thin 120 x 240px block, for when space is very limited.
 
 For example, here's a tag which will always be a medium-rectangle, even on mobile:
