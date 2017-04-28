@@ -1,6 +1,6 @@
 Good-Loop works well with Doubleclick for Publishers (DfP). Here is how to install it:
 
-This page is for people who are already familiar with DfP. If you're new to DfP and want help setting up DfP ad-slots and line-items -- we have a [beginners DfP tutorial](Beginners-DfP-Tutorial) for that.
+This page is for people who are already familiar with DfP. If you're new to DfP and want help setting up DfP ad-slots and line-items -- ask us for our Beginners-DfP-Tutorial.
 
 When you make a new Creative, choose `Third Party`
 
