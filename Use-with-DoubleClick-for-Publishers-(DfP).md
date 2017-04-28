@@ -15,9 +15,11 @@ Then in the Code Snippet field, paste in the following code:
 
 Make sure the "serve using SafeFrame" box *is* ticked. We use SafeFrame to create a lightbox for showing the video.
 
-That's it! You can now use the creative in adverts.
+You can now use the creative in adverts.
 
 Note that edits in DfP are not instant: It can take upto 10 minutes for adverts (or changes to an advert) to go live.
+
+You won't see any adverts until your account is activated! Once you have it installed, let us know and we will activate your account.
 
 ## Warning
 
