@@ -51,7 +51,7 @@ Any issues? Please contact us.
 Although Good-Loop works with DfP, we still recommend you install the Good-Loop tag directly in your page instead.   
 Why?   
 
-Doubleclick is blocked by ad-blockers. Good-Loop is not, because we only serve opt-in adverts. 
+**Doubleclick is blocked by ad-blockers, but Good-Loop is not**. This is because we only serve opt-in adverts. 
 If you serve Good-Loop via DfP, you lose this benefit, as DfP gets blocked. If you install Good-Loop directly it will display even for users with an ad-blocker.
 
 You can setup a backfill in Good-Loop, so that if we don't have a high enough value advert, it passes on to DfP (or another ad server). You can also set Good-Loop to only display when there is an adblocker present (i.e. when you would otherwise serve no ad at all).
