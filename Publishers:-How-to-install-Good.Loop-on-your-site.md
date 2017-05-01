@@ -12,7 +12,11 @@ Our ad-unit does not slow down your page -- it uses *asynchronous loading*, so y
 
 You can put multiple advert tags onto a page.
 
-Now contact us to let us know which charities you want to support. We'll set that up, and switch your flow of adverts on (until then, you won't see any change on your site). You can change the charities later.
+*Where are the adverts?*   
+
+You won't see adverts straight away. You can test the install by adding `goodloop=preview` to the url, and you will see example adverts. 
+
+Now contact us to let us know which charities you want to support. We'll set that up, and switch your flow of adverts on. You can change the charities later.
 
 **That is all that's needed for basic setup! The rest of this page lists advanced options.**
 
@@ -22,7 +26,10 @@ Now contact us to let us know which charities you want to support. We'll set tha
 
 Good-Loop provides several formats. By default, the adunit will automatically pick the best size for the space. You don't have to set anything.
 
-If needed, you can override this by setting the attribute `data-format` and/or `data-mobile-format` to one of:
+If you don't want to use a particular format, let us know and we will switch it off in the Portal. 
+You can control the format choice for desktop vs mobile, and also set Good-Loop to only display for desktop/mobile if you wish.
+
+If you want to use a specific format, you can override default behaviour by setting the attribute `data-format` and/or `data-mobile-format` to one of:
 
  - `medium-rectangle` a 300 x 250px block, good for the side of the page, or as an inset in an article.
  - `leaderboard` a 728 x 90px banner, good for the top of the page, inline in articles, or across the bottom.
@@ -41,7 +48,7 @@ For example, here's a tag which will always be a medium-rectangle, even on mobil
 
 Notes: 
 
-* Whitespace doesn't affect the tag, as long a sit remains valid html.
+* Whitespace doesn't affect the tag, as long as it remains valid html.
 * Medium Rectangle, Leaderboard, and Vertical Banner. are [IAB standard formats](https://en.wikipedia.org/wiki/Web_banner#Standard_sizes)
 
 
