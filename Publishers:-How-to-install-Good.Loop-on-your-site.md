@@ -5,7 +5,7 @@ Put this snippet into your page wherever you want an advert:
 
 ```
 <div class='goodloopad'></div>
-<script src='//as.good-loop.com/unit.js?site=%%SITE%%' async></script>
+<script src='//as.good-loop.com/unit.js' async></script>
 ```
 
 Our ad-unit does not slow down your page -- it uses *asynchronous loading*, so your page load is not affected.
