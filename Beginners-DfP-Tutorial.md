@@ -5,7 +5,7 @@ This wiki article assumes that you already have a Doubleclick For Publishers acc
 ## 01. The **All** Orders Page
 When navigating around DfP, you may find the UI pushing you towards a page called "My Orders", but we are a company, and we have many people working on the same DfP account, so what we want to see is the page called "All Orders" 
 <br>
-![ALL orders - Page](https://as.good-loop.com/vert/01-DfP-Tutoria-All-Orders-Page.png)
+![ALL orders - Page](https://as.good-loop.com/vert/01-DfP-Tutorial-All-Orders-Page.png)
 ## 02. Create a New Order
 When creating a new order, fill in the following fields using the suggestions:
 1. Name - use the naming format of $date-$mon-$sizeOfAd-$productionOrTest
@@ -17,9 +17,9 @@ When creating a new order, fill in the following fields using the suggestions:
 7. Quantity - Put in a large integer. Like 10,000
 8. Rate - £0.50 seems to work for our tests
 9. Deliver Impressions - Set this to "As Fast as Possible" because this will ensure that the ad gets shown immediately
-<br>
+
 Hit that Save button, and you'll see a page showing you your new line item. Pay attention to the buttons above your line item, one of them says "Approve". **YOU MUST CLICK THIS BUTTON** and you might see DfP warn you that you are about to overbook, but we don't care about that, so go ahead and overbook. Now click on your Line-Item. Now you'll be redirected to your Line-Item's Overview Page.
-![](https://as.good-loop.com/vert/02-DfP-Tutorial-New-Creative.png)
+![blank](https://as.good-loop.com/vert/02-DfP-Tutorial-New-Creative.png)
 On this page, DfP will warn you that you need to create a new "creative" for this new line item. So let's do that.
 ## 03. Create A New Creative for your New Order
 Click on "**Add New Creative**" , and you'll be redirected to this page:
@@ -37,7 +37,9 @@ Click on "Inventory" from the highest menu bar. You'll be directed to a page whi
 3. Give the new unit a CODE(which is a 'name' but with no spaces or special characters allowed) according to the aforementioned Name-Schema. ($date-$mon-$sizeOfAd-$productionOrTest)
 4. Specify the size of this unit as the **EXACT SAME SIZE** of the creative and order that you have just made.
 **!! THIS NEXT STEP IS THE MOST IMPORTANT STEP OF THIS ENTIRE TUTORIAL !!** You'll see:
-[override](https://as.good-loop.com/vert/05-DfP-Tutorial-Newadunit-OVERRIDE-zoom.png)
+
+![override](https://as.good-loop.com/vert/05-DfP-Tutorial-Newadunit-OVERRIDE-zoom.png)
+
 Click on "override" and **UN-TICK THE BOX** . Failing to do this will allow Google to sell the adspace to higher bidders and/or advertisers whom might fit the expected demographic better than you ad. It is simply the worst thing ever. 
 Click on "Save"
 ## Generating The Tags
