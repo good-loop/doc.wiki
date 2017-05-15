@@ -1,7 +1,7 @@
-Sorry! This page is a work in progress
+# Preamble
+This wiki article assumes that you already have a Doubleclick For Publishers account from Google.
 
-The tutorial is here:
-
-https://wiki.winterwell.com/index.php?title=Google_DfP_Tips,_Tricks,_and_Horrors
-
-But that's behgind a security rule. We'll move it to here soon!
+# Where to Begin
+## 01. The **All** Orders Page
+When navigating around DfP, you may find the UI pushing you towards a page called "My Orders", but we are a company, and we have many people working on the same DfP account, so what we want to see is the page called "All Orders" 
+<br>
