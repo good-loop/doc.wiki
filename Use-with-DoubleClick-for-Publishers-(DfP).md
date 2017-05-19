@@ -1,6 +1,6 @@
-Good-Loop works with Doubleclick for Publishers (DfP). Here is how to install it:
+Good-Loop works with Doubleclick for Publishers (DfP). Although we do recommend you use Good-Loop directly instead -- installing the tag into your pages is easy and better: DfP gets ad-blocked, plus a direct install gives more reliable lightboxes, and you can set Good-Loop to backfill with DfP. However we understand if you want to use DfP, and here is how to install Good-Loop using DfP.
 
-This page is for people who are already familiar with DfP. If you're new to DfP and want help setting up DfP ad-slots and line-items -- ask us for our Beginners-DfP-Tutorial.
+This page is for people who are already familiar with DfP. If you're new to DfP and want help setting up DfP ad-slots and line-items -- see our [[Beginners-DfP-Tutorial]].
 
 When you make a new Creative, choose `Third Party`
 
