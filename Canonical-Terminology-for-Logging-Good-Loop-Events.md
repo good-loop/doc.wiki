@@ -10,4 +10,4 @@
 | `goodloop.adview ` | A user has now watched the minimal amount of time required to contribute to a charity. | `gl.ad.enough` |
 | ? | A donation is made. | `gl.donation` |
 | `goodloop.close` | A user has closed the lightbox | `gl.close` |
-| `goodloop.click` | A user has clicked on an href item somewhere in either the lightbox or on the adunit itself. | `gl.click.through` |
+| `goodloop.click` | A user has clicked on an href item somewhere in either the lightbox or on the adunit itself. | `gl.click` |
