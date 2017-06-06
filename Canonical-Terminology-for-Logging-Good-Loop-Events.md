@@ -11,3 +11,4 @@
 | ? | A donation is made. | `gl.donation` |
 | `goodloop.close` | A user has closed the lightbox | `gl.close` |
 | `goodloop.click` | A user has clicked on an href item somewhere in either the lightbox or on the adunit itself. | `gl.click` |
+| ? | The elapsed time that video playback of the ad has actually occurred | `gl.viewtime` |
