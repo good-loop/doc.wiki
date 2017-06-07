@@ -1,8 +1,10 @@
 # Canonical Terminology for Logging Good-Loop Events:
 
+NB: the event names are designed to be good for grep
+
 |Current Term | Definition | New Term |
 | --- | --- | --- |
-| `default.pixel` | A user has visited a site on which the G-L pixel lives, and now the pixel allows G-L to track if that user interacts with the ad-unit, re-visits the site(s), and/or visits the Advertiser's click-through page. | `track` |
+| `default.pixel` | A user has visited a site on which the G-L pixel lives, and now the pixel allows G-L to track if that user interacts with the ad-unit, re-visits the site(s), and/or visits the Advertiser's click-through page. | `trk.pxl` |
 | ? | The adunit is requested by a call to unit.js. This can be confirmed against our nginx logs. Unlike other events, this event is recorded by the adserver backend calling lg.good-loop.com | `gl.request` | 
 | ? | The adunit is viewable (it's on screen). | `gl.visible` | 
 | ? | The user has paid attention to the unit (probably mouse-over on desktop is the only way we can capture this). This is not currently logged. | `gl.mouseover` | 
