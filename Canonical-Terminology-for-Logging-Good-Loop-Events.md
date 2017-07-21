@@ -13,5 +13,6 @@ NB: the event names are designed to be good for grep
 | `goodloop.adview ` | A user has now watched the minimal amount of time required to contribute to a charity. | `gl.minview` |
 | ? | A donation is made. | `gl.donation` |
 | `goodloop.close` | A user has closed the lightbox | `gl.close` |
+| ? | A user has closed the tab / navigated away from the standalone player | `gl.closeTab` |
 | `goodloop.click` | A user has clicked on an href item somewhere in either the lightbox or on the adunit itself. | `gl.click` |
 | ? | The elapsed time that video playback of the ad has actually occurred | `gl.viewtime` |
