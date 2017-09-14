@@ -6,7 +6,7 @@ This image must make it clear to the user that, if they click, they'll be shown 
 
 2. Post the image with the url: `https://as.good-loop.com/?site=<your instagram handle>.instagram`
 
-For example, our CEO Amy has the Instagram profile tall_amy_travels (https://www.instagram.com/tall_amy_travels), so she'd use https://as.good-loop.com/?site=tall_amy_travels.instagram
+For example, our CEO Amy has the Instagram profile tall_amy_travels (https://www.instagram.com/tall_amy_travels), so she'd use \https://as.good-loop.com/?site=tall_amy_travels.instagram
 
 3. Contact us to setup your charity preferences and setup your bank details.
 
