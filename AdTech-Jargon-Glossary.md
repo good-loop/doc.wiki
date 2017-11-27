@@ -10,3 +10,13 @@ This is a jargon-buster glossary -- short explanations for the terms we use. It'
 
 * Inventory: space where ads can be shown. This can include the whole range of print ads,  banner ads, interstitials, etc.
 
+== Good-Loop Terms ==
+
+Sprechen Sie Good-Loop?
+
+* Landing-page: a standalone page which plays video adverts.
+
+* Portal: our web-app for managing publisher and advertiser setup.
+
+* Unit: An advert widget that goes on web-pages. We have several variants.
+
