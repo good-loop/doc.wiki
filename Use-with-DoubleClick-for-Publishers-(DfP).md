@@ -10,7 +10,7 @@ Then in the Code Snippet field, paste in the following code:
 
 ```
 <div class='goodloopad'></div>
-<script src='//as.good-loop.com/unit.js?site=%%REFERRER_URL_ESC%%&width=%%WIDTH%%&height=%%HEIGHT%%&adunit=%%ADUNIT%%&cb=%%CACHEBUSTER%%'></script>
+<script src='//as.good-loop.com/unit.js?site=%%PATTERN:url%%&width=%%WIDTH%%&height=%%HEIGHT%%&adunit=%%ADUNIT%%&cb=%%CACHEBUSTER%%'></script>
 ```
 
 Make sure the "serve using SafeFrame" box *is* ticked. We use SafeFrame to create a lightbox for showing the video.
