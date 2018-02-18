@@ -1,6 +1,9 @@
 ## I cannot preview your ad from Google DfP
 _Or, 'Your ad doesn't appear to work very well on the DfP preview page'_
-Yes, we agree.  This is not a fault of you, nor is it a fault of our coding.  We place the blame on Google.  You see, even though you've ticked that little 'Use Safeframe' box during your DfP setup; Google DfP's Preview tool does NOT display our ad enclosed within a Safeframe.  We have no idea why this glaring oversight exists.  But we can assure you, that our ad will not be previewed correctly on the DfP Preview pane.
+Yes, we agree.  This is not a fault of you, nor is it a fault of our coding.  We place the blame on Google.  You see, even though you've ticked that little 'Use Safeframe' box during your DfP setup; Google DfP's Preview tool does NOT display our ad enclosed within a Safeframe.  We have no idea why this glaring oversight exists. 
+ But we can assure you, that our ad will not be previewed correctly on the DfP Preview pane.
+
+Fortunately, DfP *does* properly use SafeFrames where it really matters: on live pages. It is just the preview page that doesn't.
 
 ### How Can I preview your Ad on my Website?
 Wanting to preview our Ad is a perfectly reasonable want/need.  Who would want a dysfunctional Ad on their nice website? Therefore we have some suggested methods of testing/previewing our Ad on your website.
