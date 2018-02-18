@@ -12,4 +12,13 @@ Wanting to preview our Ad is a perfectly reasonable want/need.  Who would want a
 **For Ad-Media Admins:** Put hyper-specific audience-targeting parameters in place when setting up our Ad for your website, such-that you (and only you) should be able to see our Advert when you visit your website.
 
 ## The Ad looks funny / doesn't behave as expected
-99% of the time, the reason is that our Ad is being served through DfP without the necessary Safeframe.  The other 1% of the time is due to overlapping CSS rules that are inadvertently governing the way in which our Ad behaves on your website.  If you believe that you are part of this 1%, then you will have to attempt to debug your CSS on your site.  Otherwise, please contact us, and we'll take a look at it.
+
+### Does it fail to expand? 
+
+99% of the time, the reason is that our Ad is being served through DfP without the necessary Safeframe.  The other 1% of the time is due to an overlapping CSS rule that inadvertently prevents iframes from sizing properly. If you believe that you are part of this 1%, then try to alter your CSS on your site.  Otherwise, please contact us, and we'll take a look at it, and send advice.
+
+#### Does it get partly covered by other elements?
+
+This is usually due to a CSS rule in your site -- most commonly it's caused by z-index stacks. 
+Please contact us, and we'll send advice.
+
