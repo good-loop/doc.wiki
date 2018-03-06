@@ -24,6 +24,8 @@ You can put multiple advert tags onto a page.
 
 **That is all that's needed for basic setup! The rest of this page lists advanced options.**
 
+<hr>
+
 ## Options
 
 ### The Format / Size
