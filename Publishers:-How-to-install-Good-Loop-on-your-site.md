@@ -1,5 +1,11 @@
 
-Installing Good-Loop is quick and safe. You have to put some tags into your pages. You can put these directly into the pages. Or if you use a tag manager (e.g. Google Tag Manager), then you can install Good.Loop via this. **If you have to use DoubleClick for Publishers (DfP), please see [this guide](Use-with-DoubleClick-for-Publishers-(DfP))**. Please contact us if you have any issues.
+Installing Good-Loop is quick and safe. You have to put some tags into your pages. You can put these directly into the pages. Or if you use a tag manager (e.g. Google Tag Manager), then you can install Good.Loop via this. 
+
+**If you use DoubleClick for Publishers (DfP), please see [this guide](Use-with-DoubleClick-for-Publishers-(DfP))**. 
+
+Please contact us if you have any issues.
+
+<hr>
 
 Put this snippet into your page wherever you want an advert:
 
@@ -8,15 +14,13 @@ Put this snippet into your page wherever you want an advert:
 <script src='//as.good-loop.com/unit.js' async></script>
 ```
 
+Now contact us to setup which charities you want to support, and your financial arrangements. You can change the charities later.
+
+That's it!
+
 Our ad-unit does not slow down your page -- it uses *asynchronous loading*, so your page load is not affected.
 
 You can put multiple advert tags onto a page.
-
-*Where are the adverts?*   
-
-You won't see adverts straight away. You can test the install by adding `goodloop=preview` to the url, and you will see example adverts. 
-
-Now contact us to let us know which charities you want to support. We'll set that up, and switch your flow of adverts on. You can change the charities later.
 
 **That is all that's needed for basic setup! The rest of this page lists advanced options.**
 
