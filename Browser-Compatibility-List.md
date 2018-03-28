@@ -3,12 +3,12 @@
 
 Browser | Version | Compatibile
 --- | :---: | :---:
-Chrome | 56 |	YES |
-Chrome (mobile)	| 55		|	YES
-Firefox			| 51		|	YES
-Firefox (mobile)	| 50		|	YES
-Safari			| 10		|	YES
+Chrome | Latest |	YES |
+Chrome (mobile)	| Latest		|	YES
+Firefox			| Latest		|	YES
+Firefox (mobile)	| Latest		|	YES
+Safari			| Latest		|	YES
 Safari (iOS)		|9+			|	YES
 IE 				| 9			|
 IE 				| 11 		| 	YES	
-Microsoft Edge	| 38		|	YES
+Microsoft Edge	| Latest		|	YES
