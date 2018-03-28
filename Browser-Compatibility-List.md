@@ -9,6 +9,6 @@ Firefox			| Latest		|	YES
 Firefox (mobile)	| Latest		|	YES
 Safari			| Latest		|	YES
 Safari (iOS)		|9+			|	YES
-IE 				| 9			|
+IE 				| 9			| NO
 IE 				| 11 		| 	YES	
 Microsoft Edge	| Latest		|	YES
