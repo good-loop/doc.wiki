@@ -13,8 +13,16 @@ Put this snippet into your page wherever you want an advert:
 <div class='goodloopad'></div>
 <script src='//as.good-loop.com/unit.js' async></script>
 ```
+Test it out, give it a try, see what you can see.
 
-Now contact us to setup which charities you want to support, and your financial arrangements. You can change the charities later.
+If you notice that the video-playing lightbox seems to be trapped in a tiny confined space, then you'll probably want to switch to a non-expanding Good-Loop ad, by using this snippet:
+
+```
+<div class='goodloopad'></div>
+<script src='//as.good-loop.com/unit.js' async></script>
+```
+
+Once that is done, contact us to setup which charities you want to support, and your financial arrangements. You can change the charities later.
 
 That's it!
 
