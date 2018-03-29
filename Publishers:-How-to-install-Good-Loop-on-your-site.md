@@ -19,7 +19,7 @@ If you notice that the video-playing lightbox seems to be trapped in a tiny conf
 
 ```
 <div class='goodloopad'></div>
-<script src='//as.good-loop.com/unit.js' async></script>
+<script src='//as.good-loop.com/unit.js?gl.variant=click-through' async></script>
 ```
 
 Once that is done, contact us to setup which charities you want to support, and your financial arrangements. You can change the charities later.
