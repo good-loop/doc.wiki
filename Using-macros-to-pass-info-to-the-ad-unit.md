@@ -5,8 +5,20 @@ Here is an example of our adunit tag with DfP macros:
 <div class='goodloopad'></div>
 <script src='//as.good-loop.com/unit.js?site=%%SITE%%&gl_url=%%PATTERN:url%%&width=%%WIDTH%%&height=%%HEIGHT%%&adunit=%%ADUNIT%%&cb=%%CACHEBUSTER%%'></script>
 
+ %%CLICK_URL_ESC%%
+
 TODO
 list of macros from DoubleClick for Publishers which we support. The more context information you can pass to the adunit, the better.
 
-https://support.google.com/ds/answer/6048128?hl=en
-https://support.google.com/dfp_premium/answer/2376981?hl=en
+| Good-Loop parameter | DfP Macro | Description |
+| --- | --- | --- |
+| site | %%SITE%% | The website |
+| gl_url | %%PATTERN:url%% | The full url of the page |
+| width | %%WIDTH%% | Width of the ad slot |
+| height | %%HEIGHT | Height of the ad slot |
+| adunit | %%ADUNIT%% | An identifier for the ad slot |
+| cb | %%CACHEBUSTER%% | A random number to stop caching causing repreated ads |
+| click_url | %%CLICK_URL_ESC%% | A tracking url to record if a viewer clicks through. This is for the Publisher's stats. Good-Loop also provides other analytics tie-ins for advertisers to collect event based stats |
+
+See https://support.google.com/dfp_premium/answer/2376981?hl=en
+https://support.google.com/adxbuyer/answer/3187721?hl=en
