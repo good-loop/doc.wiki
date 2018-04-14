@@ -9,6 +9,8 @@ Here is an example of our adunit tag with DfP macros:
 
 Below is a list of macros from DoubleClick for Publishers which we support. The more context information you can pass to the adunit, the better.
 
+### Core Macros
+
 | Good-Loop parameter | DfP Macro | Description |
 | --- | --- | --- |
 | site | %%SITE%% | The website |
@@ -17,6 +19,16 @@ Below is a list of macros from DoubleClick for Publishers which we support. The 
 | height | %%HEIGHT | Height of the ad slot |
 | adunit | %%ADUNIT%% | An identifier for the ad slot |
 | cb | %%CACHEBUSTER%% | A random number to stop caching causing repreated ads |
+
+### Advanced Macros
+
+Event tracking macros may be needed when routing ads via a DSP or exchange.
+
+For a specific Publisher event tracking can also be setup in the Good-Loop Portal, and this is the recommended
+way to do it, as it is easier to manage.
+
+| Good-Loop parameter | DfP Macro | Description |
+| --- | --- | --- |
 | click_url | %%CLICK_URL_ESC%% | A tracking url to record if a viewer clicks through to visit the advertiser. This is for the Publisher's stats. Good-Loop also provides other analytics tie-ins for advertisers to collect event based stats |
 | cv_url | no direct equivalent | A tracking url to record when a viewer completes a video view. |
 
