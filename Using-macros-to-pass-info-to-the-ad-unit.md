@@ -18,6 +18,7 @@ Below is a list of macros from DoubleClick for Publishers which we support. The 
 | adunit | %%ADUNIT%% | An identifier for the ad slot |
 | cb | %%CACHEBUSTER%% | A random number to stop caching causing repreated ads |
 | click_url | %%CLICK_URL_ESC%% | A tracking url to record if a viewer clicks through to visit the advertiser. This is for the Publisher's stats. Good-Loop also provides other analytics tie-ins for advertisers to collect event based stats |
+| cv_url | no direct equivalent | A tracking url to record when a viewer completes a video view. |
 
 See https://support.google.com/dfp_premium/answer/2376981?hl=en
 https://support.google.com/adxbuyer/answer/3187721?hl=en
