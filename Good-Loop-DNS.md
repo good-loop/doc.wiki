@@ -1,3 +1,3 @@
 #Good-Loop DNS#
 <br>
-DNS is managed at strickingly.com
+DNS is managed at strikingly.com
